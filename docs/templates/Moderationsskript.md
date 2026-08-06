@@ -24,6 +24,6 @@ Moderationssätze (kurz):
 - "Reporter, 30s‑Summary bitte."
 
 Hilfsmittel:
-- Persona‑Vorlage (siehe Persona.md)
-- 2x2‑Board (siehe 2x2‑Priorisierung.md)
-- Wettbewerbsraster (siehe Wettbewerbsraster.md)
+- Persona‑Vorlage (siehe ISSUE-001_01_Persona.md)
+- 2x2‑Board (siehe ISSUE-001_03_2x2-Priorisierung.md)
+- Wettbewerbsraster (siehe ISSUE-001_02_Wettbewerbsraster.md)
