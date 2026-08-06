@@ -1,40 +1,7 @@
-# One‑Pager — Ergebniszusammenfassung (Vorlage)
+Hinweis: Diese Datei wurde in docs/templates/legacy/ verschoben.
 
-Titel / Session:  
-Datum:  
-Team / Gruppenname:  
-Kurz‑Ziel (1 Satz):  
+Bitte verwende die ISSUE‑präfigierten Vorlagen unter docs/templates/ISSUE-001_04_OnePager.md (bzw. die jeweilige ISSUE‑Datei) für künftige Bearbeitung.
 
-1. Zielgruppe (Kurz)
-- Haupt‑Persona (Name, Alter, Kontext, 1 Satz):  
+Original wurde kopiert nach: docs/templates/legacy/OnePager.md
 
-2. Top‑5 Bedürfnisse / Probleme (stichpunktartig)
-- 1.
-- 2.
-- 3.
-- 4.
-- 5.
-
-3. Top‑Angebot (Kurzbeschreibung, 1–2 Sätze)
-- Welchen Bedarf deckt es:  
-- Nutzenversprechen (Value Proposition):  
-
-4. Geschäftsmodell / Preisidee (Kurz)
-- Beispiel: einmalig, Abo, Spende, Zuschuss
-
-5. Wettbewerbs‑Insight (1 Satz)
-- Wichtigster Konkurrent & unsere Lücke / Vorteil
-
-6. Top‑Annahmen (3) & Validations‑Plan (je Annahme 1 Test)
-- Annahme A: Test (z. B. kurzes Interview, Anzahl / Zielgruppe)  
-- Annahme B: Test  
-- Annahme C: Test
-
-7. Nächste Schritte (3)
-1. 
-2. 
-3. 
-
-Kontakt / Verantwortliche:
-- Name:  
-- E‑Mail / Slack:  
+Neue Datei: docs/templates/ISSUE-001_04_OnePager.md

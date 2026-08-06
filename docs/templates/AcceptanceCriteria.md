@@ -1,14 +1,7 @@
-# Akzeptanzkriterien — Kurzvorlage
+Hinweis: Diese Datei wurde in docs/templates/legacy/ verschoben.
 
-Zweck: Kurze, testbare Kriterien pro Feature / User Story.
+Bitte verwende die ISSUE‑präfigierten Vorlagen unter docs/templates/ISSUE-002_05_AcceptanceCriteria.md (bzw. die jeweilige ISSUE‑Datei) für künftige Bearbeitung.
 
-Template:
-- Feature / Story: [Name]
-- Akzeptanzkriterien:
-  1. GIVEN [Vorbedingung] WHEN [Aktion] THEN [erwartetes Ergebnis]
-  2. GIVEN ... WHEN ... THEN ...
+Original wurde kopiert nach: docs/templates/legacy/AcceptanceCriteria.md
 
-Beispiel:
-- Feature: Telefonbestellung anlegen
-  1. GIVEN ein Senior ruft an und nennt Bestellung WHEN der Agent die Bestellung eingibt THEN erhält der Senior eine Bestätigungs‑SMS/Anruf.
-  2. GIVEN die Lieferung ist geplant WHEN 15 Minuten vor Ankunft THEN erhält der Senior eine Erinnerung.
+Neue Datei: docs/templates/ISSUE-002_05_AcceptanceCriteria.md

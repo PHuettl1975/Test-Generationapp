@@ -1,13 +1,7 @@
-# Screen‑Flow / Hauptfluss — Vorlage
+Hinweis: Diese Datei wurde in docs/templates/legacy/ verschoben.
 
-Zweck: Einfaches Diagramm oder Bullet‑Steps, um den Hauptfluss einer Funktion zu skizzieren.
+Bitte verwende die ISSUE‑präfigierten Vorlagen unter docs/templates/ISSUE-002_04_ScreenFlow.md (bzw. die jeweilige ISSUE‑Datei) für künftige Bearbeitung.
 
-Beispiel (Bullet‑Flow):
-- Start: Senior ruft Hotline an oder öffnet App
-- Schritt 1: Auswahl Dienstleistung (z. B. Essenslieferung)
-- Schritt 2: Eingabe / Bestätigung der Daten (Name, Adresse, Wunschzeit)
-- Schritt 3: System/Schülerfirma bestätigt Anfrage
-- Schritt 4: Lieferung / Service‑Erbringung
-- Schritt 5: Abschluss: Feedback / Check‑in
+Original wurde kopiert nach: docs/templates/legacy/ScreenFlow.md
 
-Hinweis: Für Workshops reicht ein Bullet‑Flow; für Entwickler kann später ein Wireframe ergänzt werden.
+Neue Datei: docs/templates/ISSUE-002_04_ScreenFlow.md
