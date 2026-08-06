@@ -1,22 +1,5 @@
-# Feature‑Card (Template)
+Hinweis: Diese Datei wurde auf Wunsch gelöscht und durch ISSUE‑präfixierte Vorlagen ersetzt.
 
-Name: 
-Kurzbeschreibung: 
+Verwendet stattdessen: docs/templates/ISSUE-002_03_FeatureCard.md
 
-Nutzerbedürfnis (welches Pain Point adressiert): 
-Zuordnung zur User Journey (Schritt): 
-
-Priorität: [hoch / medium / low]
-Aufwand (grob): [niedrig / mittel / hoch]
-
-Akzeptanzkriterien (Kurz & testbar):
-- AK1: 
-- AK2: 
-
-Hypothesen / Annahmen (die getestet werden müssen):
-- H1: 
-- H2: 
-
-Geschäftsmodell / Notizen (optional):
-- Preisidee: 
-- Stakeholder / Ressourcen:
+Die Originalfassung wurde in der Git‑Historie behalten und ist über die Commit‑History wiederherstellbar.
