@@ -22,7 +22,7 @@ Zitat (fiktiv oder aus Interview, 1 Satz):
 
 Wichtigste Annahmen (was wir annehmen, aber prüfen müssen):
 - A1:  Max würde mehr Zeit für die Freunde haben wenn Ihm jemand das Einkaufen abnimmt                      
-- A2:  
+- A2: Max Gesundheit profitiert weil er immer ausreichend mit gesunden Nahrungsmitteln versorgt ist.
 
 Offene Fragen / Hypothesen für Validierung (je Hypothese: Prüf­methode)
 1. Hypothese: ... — Test: kurzes Interview / Umfrage
